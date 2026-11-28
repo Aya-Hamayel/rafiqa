@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and environment
+.env
+*.env
+
+# Data and models (never commit real participant data)
+ml/data/raw/
+ml/data/*.csv
+!ml/data/.gitkeep
+ml/models/*.joblib
+
+# Flutter / IDE
+mobile/build/
+mobile/.dart_tool/
+.idea/
+.vscode/
+.DS_Store
